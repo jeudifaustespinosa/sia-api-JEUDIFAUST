@@ -14,11 +14,11 @@ app.use(express.json());
 app.get("/api/health", (req, res) => {
   res.status(200).json({
     status: "ok",
-    message: "SIA <yourname> Middleware Operational",
+    message: "SIA <Jeudi Faust T. Espinosa> Middleware Operational",
     timestamp: new Date().toISOString(),
   });
 });
 
 app.listen(PORT, () =>
-  console.log(`<Jeudi Faust Espinosa>'s Server running in Port ${PORT}`)
+  console.log(`<Jeudi Faust Espinosa's> Server running in Port ${PORT}`)
 );

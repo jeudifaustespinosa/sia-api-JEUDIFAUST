@@ -1,6 +1,6 @@
 -- 2. <yourname> orders table
 
-CREATE TABLE public.orders{
+CREATE TABLE public.orders(
     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
 
     user_id UUID NOT NULL
@@ -20,4 +20,4 @@ CREATE TABLE public.orders{
 
         ));
     created_at TIMESTAMPTZ NOT NULL DEFAULT now()
-};
+);

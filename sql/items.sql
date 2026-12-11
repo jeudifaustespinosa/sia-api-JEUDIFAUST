@@ -1,3 +1,5 @@
+--1. Jeudi Faust T. Espinosa
+
 CREATE TABLE public.items (
     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
     name VARCHAR(150) NOT NULL,

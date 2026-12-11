@@ -1,23 +1,24 @@
--- 2. <yourname> orders table
-
-CREATE TABLE public.orders(
+-- 2. JEUDI FAUST ESPINOSA orders table
+CREATE TABLE public.orders (
     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+
 
     user_id UUID NOT NULL
         REFERENCES auth.users(id)
         ON DELETE RESTRICT,
 
-    total_ammount NUMERIC (10,2) NOT NULL
+
+    total_ammount NUMERIC(10, 2) NOT NULL
         CHECK (total_ammount >= 0),
     
-    status VARchar(20) NOT NULL DEFAULT 'pending'
-        CHECK (status IN(
+    status VARCHAR(20) NOT NULL DEFAULT 'pending'
+        CHECK (status IN (
             'pending',
             'processing',
             'completed',
-            'cancelled',
+            'cancelled'
+        )),
 
 
-        ));
     created_at TIMESTAMPTZ NOT NULL DEFAULT now()
 );
